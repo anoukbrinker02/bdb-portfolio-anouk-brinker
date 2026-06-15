@@ -956,8 +956,8 @@ footer .container { display: flex; align-items: center; justify-content: space-b
   .ca-base { grid-template-columns: 1fr; }
   .profiel-grid { grid-template-columns: 1fr; }
   .tuning-row { flex-direction: column; }
-  .kader-name { min-width: 120px; font-size: 0.78rem; }
-  .letter-paper { padding: 36px 28px; }
+  .kader-name { flex: 0 0 130px; width: 130px; font-size: 0.78rem; }
+  .letter-paper { padding: 36px 28px 36px 76px; }
   .letter-paper::before { left: 52px; }
   .quote-block { padding: 36px 32px; }
   .dh-outer { width: 100%; max-width: 480px; height: 430px; }
