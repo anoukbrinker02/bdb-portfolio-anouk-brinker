@@ -47,56 +47,38 @@
 <!-- DOCENTROLLEN HUB -->
 <section class="hub-section">
   <div class="container">
-    <div style="text-align:center; margin-bottom:40px;">
-      <div class="section-label" style="justify-content:center;"><span style="background:var(--green); display:inline-block; width:20px; height:2px; border-radius:2px;"></span>HAN Docentrollen</div>
+    <div style="text-align:center; margin-bottom:44px;">
+      <div class="section-label" style="justify-content:center;">
+        <span style="background:var(--rose); display:inline-block; width:20px; height:2px; border-radius:2px;"></span>
+        HAN Docentrollen
+      </div>
       <h2 style="margin-bottom:8px;">De rol van de HBO-docent</h2>
-      <p style="max-width:460px; margin:0 auto; font-size:0.9rem; color:var(--text-sec);">Klik op een actieve rol om het bijbehorende portfolio te bekijken.</p>
+      <p style="max-width:440px; margin:0 auto; font-size:0.9rem; color:var(--text-sec);">Klik op een actieve rol om het bijbehorende portfolio te bekijken.</p>
     </div>
 
-    <div class="hub-wrap">
+    <!-- Hub diagram matching image1.png:
+         - dashed border box around the two pink pills (BDB-scope)
+         - large circle: kritisch professional
+         - two rose pills at top: ontwerper + beoordelaar
+         - three gray pills around bottom: begeleider van onderzoek (left),
+           uitvoerder van onderwijs (right), begeleider van studenten (bottom) -->
+    <div class="dh-outer">
+      <!-- Dashed boundary box -->
+      <div class="dh-box"></div>
 
-      <!-- SVG LINES (drawn behind nodes) -->
-      <svg class="hub-svg-lines" viewBox="0 0 600 510" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
-        <line x1="300" y1="255" x2="300" y2="66"  stroke="rgba(114,188,84,0.28)" stroke-width="1.5" stroke-dasharray="5,4"/>
-        <line x1="300" y1="255" x2="480" y2="194" stroke="rgba(114,188,84,0.28)" stroke-width="1.5" stroke-dasharray="5,4"/>
-        <line x1="300" y1="255" x2="414" y2="428" stroke="rgba(72,108,54,0.15)"  stroke-width="1.2" stroke-dasharray="4,5"/>
-        <line x1="300" y1="255" x2="186" y2="428" stroke="rgba(72,108,54,0.15)"  stroke-width="1.2" stroke-dasharray="4,5"/>
-        <line x1="300" y1="255" x2="120" y2="194" stroke="rgba(72,108,54,0.15)"  stroke-width="1.2" stroke-dasharray="4,5"/>
-      </svg>
-
-      <!-- CENTER: Kritisch Professional -->
-      <a href="luk1.html" class="hub-center">
-        <span class="hub-center-luk">LUK 1</span>
-        <h3>Kritisch<br>Professional</h3>
-      </a>
-
-      <!-- TOP: Ontwerper (LUK 2 & 3) -->
-      <a href="ontwerper.html" class="hub-node active hn-top">
-        <span class="hub-node-luk">LUK 2 &amp; 3</span>
-        <h4>Ontwerper<br>van onderwijs</h4>
-      </a>
-
-      <!-- TOP-RIGHT: Beoordelaar (LUK 4) -->
-      <a href="luk4.html" class="hub-node active hn-tr">
-        <span class="hub-node-luk">LUK 4</span>
-        <h4>Beoordelaar /<br>Examinator</h4>
-      </a>
-
-      <!-- BOTTOM-RIGHT: Begeleider studenten -->
-      <div class="hub-node disabled hn-br">
-        <h4>Begeleider<br>van studenten</h4>
+      <!-- Active rose pills (BDB-scope rollen) -->
+      <div class="dh-pills-top">
+        <a href="ontwerper.html" class="dh-pill-active">ontwerper</a>
+        <a href="luk4.html"     class="dh-pill-active">beoordelaar</a>
       </div>
 
-      <!-- BOTTOM-LEFT: Uitvoerder -->
-      <div class="hub-node disabled hn-bl">
-        <h4>Uitvoerder<br>van onderwijs</h4>
-      </div>
+      <!-- Central circle: kritisch professional -->
+      <a href="luk1.html" class="dh-circle">kritisch professional</a>
 
-      <!-- TOP-LEFT: Begeleider onderzoek -->
-      <div class="hub-node disabled hn-tl">
-        <h4>Begeleider<br>van onderzoek</h4>
-      </div>
-
+      <!-- Inactive roles (not in this portfolio) -->
+      <div class="dh-pill-inactive dh-left">begeleider van<br>onderzoek</div>
+      <div class="dh-pill-inactive dh-right">uitvoerder van<br>onderwijs</div>
+      <div class="dh-pill-inactive dh-bottom">begeleider van<br>studenten</div>
     </div>
 
     <div class="hub-legend">
@@ -120,7 +102,10 @@
 <section class="roles-section">
   <div class="container">
     <div style="text-align:center; margin-bottom:32px;">
-      <div class="section-label" style="justify-content:center;"><span style="background:var(--green); display:inline-block; width:20px; height:2px; border-radius:2px;"></span>Portfolio</div>
+      <div class="section-label" style="justify-content:center;">
+        <span style="background:var(--rose); display:inline-block; width:20px; height:2px; border-radius:2px;"></span>
+        Portfolio
+      </div>
       <h2>Bekijk de leeruitkomsten</h2>
     </div>
 
