@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BDB Portfolio — Anouk Brinker</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="container">
+    <a href="index.html" class="nav-brand">
+      <span class="nav-brand-name">Anouk Brinker</span>
+      <span class="nav-brand-sub">BDB Portfolio</span>
+    </a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="luk1.html">LUK 1</a>
+      <a href="ontwerper.html">LUK 2 &amp; 3</a>
+      <a href="luk4.html">LUK 4</a>
+    </div>
+    <button class="nav-burger" id="nav-burger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<div class="nav-mobile" id="nav-mobile">
+  <a href="index.html">Home</a>
+  <a href="luk1.html">LUK 1 — Kritisch Professional</a>
+  <a href="ontwerper.html">LUK 2 &amp; 3 — Ontwerper</a>
+  <a href="luk4.html">LUK 4 — Beoordelaar</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="container hero-content">
+    <div class="hero-pill">
+      <i data-lucide="graduation-cap" width="14" height="14"></i>
+      BDB Trainingsportfolio · Hogeschool Arnhem Nijmegen
+    </div>
+    <h1>Mijn reis als<br><span class="accent">HBO-docent</span></h1>
+    <p class="lead">
+      Dit portfolio documenteert mijn professionele ontwikkeling tijdens de Basis Didactische
+      Bekwaamheidstraining (BDB) aan de HAN, vanuit mijn rol bij de Minor Circulaire Economie.
+    </p>
+    <div class="hero-cta">
+      <a href="luk1.html" class="btn btn-primary">
+        <i data-lucide="play" width="16" height="16"></i>
+        Portfolio bekijken
+      </a>
+      <a href="#rollen" class="btn btn-outline-white">
+        <i data-lucide="layout-grid" width="16" height="16"></i>
+        Docentrollen
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO STRIP -->
+<section class="section section--white" style="padding: 56px 0;">
+  <div class="container">
+    <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:20px;">
+      <div class="card" style="display:flex; align-items:flex-start; gap:16px; padding:22px;">
+        <div class="card-icon ci-teal"><i data-lucide="user" width="20" height="20"></i></div>
+        <div>
+          <h4 style="margin-bottom:4px;">Anouk Brinker</h4>
+          <p style="font-size:0.84rem;">Docent Minor Circulaire Economie, HAN</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:flex-start; gap:16px; padding:22px;">
+        <div class="card-icon ci-pink"><i data-lucide="book-open" width="20" height="20"></i></div>
+        <div>
+          <h4 style="margin-bottom:4px;">BDB Training</h4>
+          <p style="font-size:0.84rem;">Basis Didactische Bekwaamheid · Hogeschool Arnhem Nijmegen</p>
+        </div>
+      </div>
+      <div class="card" style="display:flex; align-items:flex-start; gap:16px; padding:22px;">
+        <div class="card-icon ci-green"><i data-lucide="leaf" width="20" height="20"></i></div>
+        <div>
+          <h4 style="margin-bottom:4px;">Minor Circulaire Economie</h4>
+          <p style="font-size:0.84rem;">Context voor alle leerervaringen en reflecties</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCENTROLLEN -->
+<section class="section section--dark anchor" id="rollen">
+  <div class="container">
+    <div class="section-label" style="color:var(--green);"><span style="background:var(--green);"></span>Navigatie</div>
+    <h2 style="color:var(--white); margin-bottom:10px;">HAN Docentrollen</h2>
+    <p style="color:rgba(255,255,255,0.6); max-width:520px; margin-bottom:0;">
+      De BDB-training is opgebouwd rond zes docentrollen. Dit portfolio dekt de rollen
+      waarvoor ik LUK's heb uitgewerkt. Klik op een actieve rol om naar dat onderdeel te gaan.
+    </p>
+
+    <div class="roles-grid">
+
+      <!-- Kritisch Professional — ACTIEF -->
+      <a href="luk1.html" class="role-card clickable">
+        <span class="role-badge rb-active">LUK 1</span>
+        <div class="role-icon ri-active">
+          <i data-lucide="compass" width="24" height="24"></i>
+        </div>
+        <h3>Kritisch Professional</h3>
+        <p>Professionele identiteit, SWOT, leerdoelen en persoonlijke ambitie</p>
+        <i data-lucide="arrow-right" class="role-arrow" width="18" height="18"></i>
+      </a>
+
+      <!-- Ontwerper — ACTIEF -->
+      <a href="ontwerper.html" class="role-card clickable">
+        <span class="role-badge rb-active">LUK 2 &amp; 3</span>
+        <div class="role-icon ri-active">
+          <i data-lucide="pen-tool" width="24" height="24"></i>
+        </div>
+        <h3>Ontwerper</h3>
+        <p>Leertheorieën, onderwijsmodellen, kaders HBO en opleidingsvisie</p>
+        <i data-lucide="arrow-right" class="role-arrow" width="18" height="18"></i>
+      </a>
+
+      <!-- Beoordelaar — ACTIEF -->
+      <a href="luk4.html" class="role-card clickable">
+        <span class="role-badge rb-active">LUK 4</span>
+        <div class="role-icon ri-active">
+          <i data-lucide="check-square" width="24" height="24"></i>
+        </div>
+        <h3>Beoordelaar</h3>
+        <p>Constructive alignment, toetsontwerp, analyse en toetsprofiel</p>
+        <i data-lucide="arrow-right" class="role-arrow" width="18" height="18"></i>
+      </a>
+
+      <!-- Begeleider van onderzoek — INACTIEF -->
+      <div class="role-card disabled">
+        <span class="role-badge rb-soon">Niet in portfolio</span>
+        <div class="role-icon ri-dim">
+          <i data-lucide="search" width="24" height="24"></i>
+        </div>
+        <h3>Begeleider van onderzoek</h3>
+        <p>Volgt in een later stadium</p>
+      </div>
+
+      <!-- Uitvoerder van onderwijs — INACTIEF -->
+      <div class="role-card disabled">
+        <span class="role-badge rb-soon">Niet in portfolio</span>
+        <div class="role-icon ri-dim">
+          <i data-lucide="presentation" width="24" height="24"></i>
+        </div>
+        <h3>Uitvoerder van onderwijs</h3>
+        <p>Volgt in een later stadium</p>
+      </div>
+
+      <!-- Begeleider van studenten — INACTIEF -->
+      <div class="role-card disabled">
+        <span class="role-badge rb-soon">Niet in portfolio</span>
+        <div class="role-icon ri-dim">
+          <i data-lucide="users" width="24" height="24"></i>
+        </div>
+        <h3>Begeleider van studenten</h3>
+        <p>Volgt in een later stadium</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOE TE GEBRUIKEN -->
+<section class="section section--white" style="padding:60px 0;">
+  <div class="container">
+    <div class="section-label">Leeswijzer</div>
+    <h2 class="section-title">Zo is dit portfolio opgebouwd</h2>
+    <div style="display:grid; grid-template-columns: repeat(3,1fr); gap:20px; margin-top:32px;">
+      <div class="card">
+        <div class="card-icon ci-teal"><i data-lucide="zap" width="20" height="20"></i></div>
+        <h4 style="margin-bottom:8px;">Snel scannen</h4>
+        <p style="font-size:0.875rem;">Iedere sectie begint met de essentie. Koppen en labels geven direct houvast.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon ci-pink"><i data-lucide="mouse-pointer-click" width="20" height="20"></i></div>
+        <h4 style="margin-bottom:8px;">Interactief verdiepen</h4>
+        <p style="font-size:0.875rem;">Klik op kaarten, accordions en tegels voor uitgebreide toelichting en analyses.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon ci-green"><i data-lucide="navigation" width="20" height="20"></i></div>
+        <h4 style="margin-bottom:8px;">Gericht navigeren</h4>
+        <p style="font-size:0.875rem;">Gebruik het navigatiemenu of de pijlen onderaan elke pagina om te navigeren.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-left">
+      <h4>Anouk Brinker</h4>
+      <p>BDB Trainingsportfolio · Hogeschool Arnhem Nijmegen · Minor Circulaire Economie</p>
+    </div>
+    <div class="foot-right">
+      <span style="font-size:0.78rem; color:rgba(255,255,255,0.35); align-self:center;">© 2026</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
