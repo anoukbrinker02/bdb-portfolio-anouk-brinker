@@ -56,8 +56,32 @@
     <h2 class="section-title">Constructive Alignment</h2>
     <p class="section-desc">De drie elementen van constructive alignment moeten op elkaar aansluiten voor samenhangend onderwijs.</p>
 
-    <div class="diagram-img-wrap narrow">
-      <img src="assets/images/image2.jpeg" alt="Constructive Alignment driehoek: leeruitkomsten, leeractiviteiten en toetsen">
+    <!-- CA triangle: apex = leeruitkomsten, base = toetsen + leeractiviteiten -->
+    <div class="ca-triangle">
+      <div class="ca-top">
+        <div class="ca-apex-box">
+          <div class="ca-apex-icon"><i data-lucide="target" width="22" height="22"></i></div>
+          Leeruitkomsten
+        </div>
+      </div>
+      <svg class="ca-tri-lines" viewBox="0 0 600 70" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+        <line x1="300" y1="0" x2="110" y2="70" stroke="rgba(189,120,128,0.42)" stroke-width="2" stroke-dasharray="6,4"/>
+        <line x1="300" y1="0" x2="490" y2="70" stroke="rgba(189,120,128,0.42)" stroke-width="2" stroke-dasharray="6,4"/>
+        <line x1="110" y1="70" x2="490" y2="70" stroke="rgba(189,120,128,0.28)" stroke-width="2" stroke-dasharray="6,4"/>
+      </svg>
+      <div class="ca-base">
+        <div class="ca-node">
+          <div class="ca-node-icon"><i data-lucide="clipboard-check" width="20" height="20"></i></div>
+          <h4>Toetsen (Assessments)</h4>
+          <p>Hoe beoordeel je of de leeruitkomst bereikt is?</p>
+        </div>
+        <div class="ca-node">
+          <div class="ca-node-icon"><i data-lucide="pencil" width="20" height="20"></i></div>
+          <h4>Leeractiviteiten</h4>
+          <p>Welke activiteiten helpen studenten de leeruitkomst bereiken?</p>
+        </div>
+      </div>
+      <p style="text-align:center; font-size:0.82rem; margin-top:20px; font-style:italic;">De drie elementen moeten op elkaar zijn afgestemd.</p>
     </div>
   </div>
 </section>
@@ -107,8 +131,34 @@
     <h2 class="section-title">Tuning systematiek</h2>
     <p class="section-desc">Wat hoort er thuis in een leeruitkomst? Vijf onderdelen vormen samen een sterke leeruitkomst.</p>
 
-    <div class="diagram-img-wrap">
-      <img src="assets/images/image3.jpeg" alt="De constructie van een leeruitkomst: actief werkwoord, type, inhoud, standaard en scope/context">
+    <!-- Tuning systematiek: 5 gekleurde vlakken = 5 elementen van een sterke leeruitkomst -->
+    <div class="tuning-container">
+      <div class="tuning-header">De vijf elementen van een sterke leeruitkomst</div>
+      <div class="tuning-row">
+        <div class="tuning-item ti-0">
+          <h4>Actief werkwoord</h4>
+          <span>Beschrijft de handeling op het juiste Bloom-niveau</span>
+        </div>
+        <div class="tuning-item ti-1">
+          <h4>Type</h4>
+          <span>Kennis, vaardigheid of attitude</span>
+        </div>
+        <div class="tuning-item ti-2">
+          <h4>Inhoud</h4>
+          <span>Het vakinhoudelijke onderwerp</span>
+        </div>
+        <div class="tuning-item ti-3">
+          <h4>Standaard</h4>
+          <span>De kwaliteitsnorm of cesuur</span>
+        </div>
+        <div class="tuning-item ti-4">
+          <h4>Scope / Context</h4>
+          <span>De beroepssituatie of context</span>
+        </div>
+      </div>
+      <div class="tuning-formula">
+        Voorbeeld: <em>"analyseert [werkwoord] complexe duurzaamheidsvraagstukken [inhoud] grondig en onderbouwd [standaard] in een professionele beroepspraktijk [context]"</em>
+      </div>
     </div>
   </div>
 </section>
@@ -120,9 +170,76 @@
     <h2 class="section-title">Taxonomie van Bloom</h2>
     <p class="section-desc">Van lagere naar hogere orde denkniveaus. De minor werkt op niveaus 4 t/m 6.</p>
 
-    <div class="diagram-img-wrap wide">
-      <img src="assets/images/image4.jpeg" alt="Taxonomie van Bloom — horizontale tabel met zes denkniveaus">
+    <!-- Bloom horizontale tabel: 6 niveaus, laag naar hoog, minor = 4-6 -->
+    <div class="bloom-horiz">
+      <div class="bloom-col bc1">
+        <div class="bloom-col-head">Onthouden</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 1</div>
+          <ul>
+            <li>Herkennen</li>
+            <li>Reproduceren</li>
+            <li>Opsommen</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bloom-col bc2">
+        <div class="bloom-col-head">Begrijpen</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 2</div>
+          <ul>
+            <li>Uitleggen</li>
+            <li>Samenvatten</li>
+            <li>Vergelijken</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bloom-col bc3">
+        <div class="bloom-col-head">Toepassen</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 3</div>
+          <ul>
+            <li>Gebruiken</li>
+            <li>Uitvoeren</li>
+            <li>Implementeren</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bloom-col bc4">
+        <div class="bloom-col-head">Analyseren</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 4 ↑</div>
+          <ul>
+            <li>Onderscheiden</li>
+            <li>Structureren</li>
+            <li>Attribueren</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bloom-col bc5">
+        <div class="bloom-col-head">Evalueren</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 5</div>
+          <ul>
+            <li>Beoordelen</li>
+            <li>Beargumenteren</li>
+            <li>Controleren</li>
+          </ul>
+        </div>
+      </div>
+      <div class="bloom-col bc6">
+        <div class="bloom-col-head">Creëren</div>
+        <div class="bloom-col-body">
+          <div class="bloom-col-level">Niveau 6</div>
+          <ul>
+            <li>Ontwerpen</li>
+            <li>Construeren</li>
+            <li>Produceren</li>
+          </ul>
+        </div>
+      </div>
     </div>
+    <p style="text-align:center; font-size:0.82rem; margin-top:14px; font-style:italic;">De minor werkt op niveaus 4 t/m 6 — hogere orde denken</p>
   </div>
 </section>
 
@@ -207,8 +324,47 @@
     <h2 class="section-title">Kwaliteitscriteria voor toetsen</h2>
     <p class="section-desc">Klik op een criterium voor meer toelichting. Elk criterium valt onder validiteit, betrouwbaarheid, condities of functie.</p>
 
-    <div class="diagram-img-wrap">
-      <img src="assets/images/image5.jpeg" alt="Kwaliteitscriteria voor toetsen — wiel met validiteit, betrouwbaarheid, condities en functie">
+    <!-- Kwaliteitscriteria wiel: 4 kwadranten rond een centraal label -->
+    <div class="kwali-wheel-wrap">
+      <div class="kwali-wheel">
+        <div class="kwali-q kwali-q1">
+          <h5>Validiteit</h5>
+          <ul>
+            <li>Inhoudsvaliditeit</li>
+            <li>Begripsvaliditeit</li>
+            <li>Predictieve validiteit</li>
+            <li>Constructvaliditeit</li>
+          </ul>
+        </div>
+        <div class="kwali-q kwali-q2">
+          <h5>Betrouwbaarheid</h5>
+          <ul>
+            <li>Consistentie</li>
+            <li>Objectiviteit</li>
+            <li>Nauwkeurigheid</li>
+            <li>Reproduceerbaarheid</li>
+          </ul>
+        </div>
+        <div class="kwali-q kwali-q3">
+          <h5>Condities</h5>
+          <ul>
+            <li>Haalbaarheid</li>
+            <li>Transparantie</li>
+            <li>Eerlijkheid</li>
+            <li>Toegankelijkheid</li>
+          </ul>
+        </div>
+        <div class="kwali-q kwali-q4">
+          <h5>Functie</h5>
+          <ul>
+            <li>Formatief</li>
+            <li>Summatief</li>
+            <li>Diagnostisch</li>
+            <li>Certificerend</li>
+          </ul>
+        </div>
+      </div>
+      <div class="kwali-center">Kwaliteits&shy;criteria</div>
     </div>
   </div>
 </section>
@@ -220,8 +376,55 @@
     <h2 class="section-title">Toetscyclus</h2>
     <p class="section-desc">Klik op een stap voor meer toelichting en tips.</p>
 
-    <div class="diagram-img-wrap">
-      <img src="assets/images/image6.png" alt="Toetscyclus — cirkel met zeven stappen: basisontwerp, toetsmatrijs, construeren en normeren, afnemen, beoordelen en analyseren, registreren en communiceren, evalueren en verbeteren">
+    <!-- Toetscyclus: 7 genummerde stappen in een cirkel, SVG -->
+    <div class="cycle-svg-wrap">
+      <svg viewBox="0 0 700 600" xmlns="http://www.w3.org/2000/svg">
+        <!-- Dashed ring -->
+        <circle cx="350" cy="300" r="185" fill="none" stroke="rgba(16,43,31,0.20)" stroke-width="2.5" stroke-dasharray="8,5"/>
+        <!-- Center circle -->
+        <circle cx="350" cy="300" r="70" fill="#102b1f" stroke="rgba(189,120,128,0.30)" stroke-width="2"/>
+        <text x="350" y="293" text-anchor="middle" font-size="12" font-weight="700" fill="#ffd9d9" font-family="Poppins,sans-serif">Toets-</text>
+        <text x="350" y="311" text-anchor="middle" font-size="12" font-weight="700" fill="#ffd9d9" font-family="Poppins,sans-serif">cyclus</text>
+
+        <!-- Node 1: Basisontwerp (top, 270°) pos=(350,115) -->
+        <circle cx="350" cy="115" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="350" y="120" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">1</text>
+        <text x="350" y="58" text-anchor="middle" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Basisontwerp</text>
+
+        <!-- Node 2: Toetsmatrijs (~321°) pos=(495,185) -->
+        <circle cx="495" cy="185" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="495" y="190" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">2</text>
+        <text x="535" y="152" text-anchor="start" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Toetsmatrijs</text>
+
+        <!-- Node 3: Construeren en normeren (~13°) pos=(530,341) -->
+        <circle cx="530" cy="341" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="530" y="346" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">3</text>
+        <text x="563" y="333" text-anchor="start" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Construeren</text>
+        <text x="563" y="349" text-anchor="start" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">&amp; normeren</text>
+
+        <!-- Node 4: Afnemen (~64°) pos=(430,467) -->
+        <circle cx="430" cy="467" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="430" y="472" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">4</text>
+        <text x="430" y="514" text-anchor="middle" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Afnemen</text>
+
+        <!-- Node 5: Beoordelen en analyseren (~116°) pos=(270,467) -->
+        <circle cx="270" cy="467" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="270" y="472" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">5</text>
+        <text x="270" y="514" text-anchor="middle" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Beoordelen</text>
+        <text x="270" y="530" text-anchor="middle" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">&amp; analyseren</text>
+
+        <!-- Node 6: Registreren en communiceren (~167°) pos=(170,341) -->
+        <circle cx="170" cy="341" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="170" y="346" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">6</text>
+        <text x="137" y="333" text-anchor="end" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Registreren</text>
+        <text x="137" y="349" text-anchor="end" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">&amp; communiceren</text>
+
+        <!-- Node 7: Evalueren en verbeteren (~219°) pos=(205,185) -->
+        <circle cx="205" cy="185" r="26" fill="#4d0011" stroke="rgba(189,120,128,0.40)" stroke-width="1.5"/>
+        <text x="205" y="190" text-anchor="middle" font-size="13" font-weight="800" fill="#ffd9d9" font-family="Poppins,sans-serif">7</text>
+        <text x="165" y="152" text-anchor="end" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">Evalueren</text>
+        <text x="165" y="168" text-anchor="end" font-size="11" font-weight="600" fill="#102b1f" font-family="Poppins,sans-serif">&amp; verbeteren</text>
+      </svg>
     </div>
   </div>
 </section>
