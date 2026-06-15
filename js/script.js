@@ -151,12 +151,31 @@ function closeModals() {
 }
 
 /* ---- TOETSCYCLUS ---- */
+const cycleStepData = [
+  { title: 'Basisontwerp', desc: 'De leeruitkomsten vormen de basis voor het ontwerp van de toets. Past de vorm van de toets bij de LUKS (validiteit).' },
+  { title: 'Toetsmatrijs', desc: 'Hoe verdeel je onderwerpen uit LUKS in de toets – dit is vooral de dekking.' },
+  { title: 'Construeren & normeren', desc: 'Het daadwerkelijk maken van de toets, en het bepalen van de normering (wat krijgt daadwerkelijk hoeveel punten). Inclusief instructie voor docenten. Transparantie speelt hier een grote rol: weten studenten van tevoren wat er van ze wordt verwacht.' },
+  { title: 'Afnemen', desc: 'Hierbij zijn vooral de omstandigheden belangrijk, met name voor de betrouwbaarheid. Zijn de omstandigheden vergelijkbaar voor alle studenten?' },
+  { title: 'Beoordelen, verwerken en analyseren', desc: 'Houd rekening met de oordeelkundigheid van de docenten én triangulatie: beoordeel vanuit meerdere perspectieven. Bijvoorbeeld door meerdere docenten een toets te laten beoordelen en analyseren.' },
+  { title: 'Resultaat registreren (OSIRIS) en communiceren', desc: 'Transparantie is belangrijk. Geef feedback mee aan de studenten. Daarin kun je het leereffect en onderwijseffect meenemen.' },
+  { title: 'Evalueren en verbeteren', desc: 'Het is belangrijk om een toetsproces ook altijd te evalueren, zo verhoog je ook het onderwijseffect. Tip: evalueer niet alleen met docenten, maar betrek ook de studenten hierbij.' }
+];
+
 function initCycleItems() {
-  document.querySelectorAll('.cycle-item').forEach(item => {
-    item.addEventListener('click', () => {
-      const isOpen = item.classList.contains('open');
-      document.querySelectorAll('.cycle-item.open').forEach(i => i.classList.remove('open'));
-      if (!isOpen) item.classList.add('open');
+  const modal   = document.getElementById('modal-cycle');
+  const titleEl = document.getElementById('cycle-modal-title');
+  const descEl  = document.getElementById('cycle-modal-desc');
+  if (!modal) return;
+
+  document.querySelectorAll('.cycle-node').forEach(node => {
+    node.addEventListener('click', () => {
+      const step = parseInt(node.dataset.step, 10);
+      const data = cycleStepData[step - 1];
+      if (!data) return;
+      titleEl.textContent = `Stap ${step}: ${data.title}`;
+      descEl.textContent  = data.desc;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
     });
   });
 }

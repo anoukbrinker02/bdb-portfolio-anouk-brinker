@@ -545,6 +545,7 @@ p  { font-size: 1rem; color: rgba(255,255,255,0.85); }
 .fc-front h4 { color: var(--blush); font-size: 0.97rem; line-height: 1.55; font-weight: 600; }
 .fc-back p   { font-size: 0.875rem; color: var(--text-sec); line-height: 1.7; }
 .section--white .fc-back p { color: rgba(255,255,255,0.82) !important; }
+.section--white .fc-front h4 { color: var(--mint) !important; }
 .fc-hint { display: flex; align-items: center; gap: 6px; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; opacity: 0.52; }
 .fc-front .fc-hint { color: var(--rose); }
 .fc-back  .fc-hint { color: var(--text-muted); }
@@ -764,6 +765,7 @@ p  { font-size: 1rem; color: rgba(255,255,255,0.85); }
 .compare-head { padding: 16px 22px; font-weight: 700; font-size: 0.92rem; display: flex; align-items: center; gap: 10px; }
 .ch-primary { background: var(--pine); color: var(--blush); }
 .ch-pink    { background: var(--wine); color: var(--blush); }
+.ch-mint    { background: var(--mint); color: var(--wine); }
 .compare-body { padding: 18px 22px; }
 .compare-body ul { display: flex; flex-direction: column; gap: 10px; }
 .compare-body li { display: flex; align-items: flex-start; gap: 9px; font-size: 0.875rem; color: var(--text-sec); line-height: 1.55; }
@@ -897,6 +899,10 @@ p  { font-size: 1rem; color: rgba(255,255,255,0.85); }
 .pb-primary { background: rgba(189,120,128,0.18); color: var(--rose); }
 .pb-low     { background: var(--primary-dim); color: var(--text-muted); }
 .profiel-item.strong .pb-primary { background: rgba(255,217,217,0.14); color: var(--blush); }
+.profiel-item.strong.pb-rose { background: rgba(189,120,128,0.22); border-color: rgba(189,120,128,0.38); }
+.profiel-item.pb-wine { background: rgba(77,0,17,0.40); border-color: rgba(189,120,128,0.22); }
+.profiel-item.pb-wine h4 { color: var(--blush); }
+.profiel-item.pb-wine p  { color: var(--text-sec); }
 
 /* ---- MODAL ---- */
 .modal-overlay { position: fixed; inset: 0; background: rgba(5,10,6,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 24px; opacity: 0; pointer-events: none; transition: opacity 0.28s ease; }
@@ -1055,8 +1061,8 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 .bloom-col-body li::before { content: '• '; color: rgba(255,255,255,0.40); }
 .bc1 { background: rgba(16,43,31,0.60); }   .bc1 .bloom-col-head { background: rgba(16,43,31,0.90); }
 .bc2 { background: rgba(28,56,40,0.55); }   .bc2 .bloom-col-head { background: rgba(28,56,40,0.85); }
-.bc3 { background: rgba(77,0,17,0.35); }    .bc3 .bloom-col-head { background: rgba(77,0,17,0.70); }
-.bc4 { background: rgba(77,0,17,0.50); }    .bc4 .bloom-col-head { background: rgba(77,0,17,0.85); }
+.bc3 { background: rgba(150,20,45,0.68); }   .bc3 .bloom-col-head { background: rgba(150,20,45,0.92); }
+.bc4 { background: rgba(110,5,25,0.82); }   .bc4 .bloom-col-head { background: rgba(110,5,25,0.98); }
 .bc5 { background: rgba(189,120,128,0.22); } .bc5 .bloom-col-head { background: rgba(189,120,128,0.50); }
 .bc6 { background: rgba(189,120,128,0.35); } .bc6 .bloom-col-head { background: var(--rose); }
 
@@ -1105,9 +1111,11 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 }
 
 /* ---- TOETSCYCLUS SVG ---- */
-.cycle-svg-wrap { max-width: 560px; margin: 0 auto; }
+.cycle-svg-wrap { max-width: 680px; margin: 0 auto; }
 .cycle-svg-wrap svg { width: 100%; height: auto; }
 .cycle-step-label { font-family: 'Poppins', sans-serif; }
+.cycle-node { cursor: pointer; }
+.cycle-node:hover > circle { fill: var(--rose); transition: fill 0.2s ease; }
 
 /* ---- TUNING ROW extra wrapper ---- */
 .tuning-container { max-width: 880px; }
@@ -1117,4 +1125,9 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 .tuning-item + .tuning-item { border-left: 2px solid rgba(255,255,255,0.10); }
 .tuning-item h4   { font-size: 0.875rem; font-weight: 700; color: inherit; margin-bottom: 4px; }
 .tuning-item span { font-size: 0.72rem; opacity: 0.82; display: block; color: inherit; line-height: 1.4; }
+.section--white .ti-0 h4 { color: #ffd9d9 !important; }
+.section--white .ti-1 h4 { color: #102b1f !important; }
+.section--white .ti-2 h4 { color: #ffd9d9 !important; }
+.section--white .ti-3 h4 { color: #4d0011 !important; }
+.section--white .ti-4 h4 { color: #102b1f !important; }
 
