@@ -11,6 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initCycleItems();
   initKwaliItems();
   initStatBars();
+  initKaderTiles();
 });
 
 /* ---- LUCIDE ---- */
@@ -184,6 +185,22 @@ function initCycleItems() {
 function initKwaliItems() {
   document.querySelectorAll('.kwali-item').forEach(item => {
     item.addEventListener('click', () => item.classList.toggle('active'));
+  });
+}
+
+/* ---- KADERS ALS BLOKJES ---- */
+function initKaderTiles() {
+  const modal   = document.getElementById('modal-kader');
+  const titleEl = document.getElementById('kader-modal-title');
+  const bodyEl  = document.getElementById('kader-modal-body');
+  if (!modal) return;
+  document.querySelectorAll('.kader-tile').forEach(tile => {
+    tile.addEventListener('click', () => {
+      titleEl.textContent = tile.querySelector('.kader-tile-name').textContent;
+      bodyEl.innerHTML    = tile.querySelector('.kader-tile-text').innerHTML;
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    });
   });
 }
 
