@@ -689,6 +689,11 @@ p  { font-size: 1rem; color: rgba(255,255,255,0.85); }
 .minor-badge { display: inline-flex; align-items: center; gap: 7px; background: rgba(189,120,128,0.14); border: 1px solid rgba(189,120,128,0.24); border-radius: 6px; padding: 4px 12px; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.11em; text-transform: uppercase; color: var(--rose); margin-bottom: 14px; }
 .minor-block h3 { color: var(--blush); font-size: 1.05rem; margin-bottom: 10px; position: relative; z-index: 1; }
 .minor-block p  { color: var(--text-sec); font-size: 0.93rem; line-height: 1.75; position: relative; z-index: 1; }
+.minor-block h4  { color: var(--blush); font-size: 0.95rem; margin: 22px 0 8px; position: relative; z-index: 1; }
+.minor-block p + p  { margin-top: 12px; }
+.minor-block ul  { margin: 10px 0 0 18px; position: relative; z-index: 1; }
+.minor-block li  { color: var(--text-sec); font-size: 0.93rem; line-height: 1.75; margin-bottom: 6px; }
+.minor-block li strong  { color: var(--blush); }
 
 /* Minor block on blush bg */
 .section--white .minor-block { background: linear-gradient(135deg, var(--wine) 0%, var(--wine-2) 100%); }
