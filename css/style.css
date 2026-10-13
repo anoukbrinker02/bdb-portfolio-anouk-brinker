@@ -1014,11 +1014,17 @@ footer .container { display: flex; align-items: center; justify-content: space-b
   margin-bottom: 4px;
 }
 
-/* ---- CA TRIANGLE DIAGRAM ---- */
-.ca-triangle { max-width: 680px; margin: 0 auto; }
-.ca-top { display: flex; justify-content: center; position: relative; z-index: 2; }
-.ca-tri-lines { display: block; width: 100%; margin: -10px 0; position: relative; z-index: 1; pointer-events: none; }
-.ca-base { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; position: relative; z-index: 2; }
+/* ---- CONSTRUCTIVE ALIGNMENT FIGURE ---- */
+.ca-fig { position: relative; max-width: 680px; margin: 0 auto; aspect-ratio: 600 / 440; }
+.ca-fig-lines { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.ca-fig-lines line { stroke: var(--rose); stroke-width: 2.5; }
+.ca-fig-head { fill: var(--rose); }
+.ca-fig .ca-node { position: absolute; width: 33%; height: 38%; padding: 14px; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+.ca-pos-top   { left: 33.5%; top: 0; }
+.ca-pos-left  { left: 0;     bottom: 0; }
+.ca-pos-right { right: 0;    bottom: 0; }
+.ca-fig-sep   { display: none; }
+.ca-fig-caption { text-align: center; font-size: 0.82rem; margin-top: 20px; font-style: italic; }
 .ca-node {
   background: var(--bg-alt);
   border: 2px solid var(--border);
@@ -1032,27 +1038,18 @@ footer .container { display: flex; align-items: center; justify-content: space-b
 .ca-node-icon { width: 44px; height: 44px; border-radius: 11px; background: rgba(189,120,128,0.14); color: var(--rose); margin: 0 auto 12px; display: flex; align-items: center; justify-content: center; }
 .ca-node h4 { color: var(--rose); margin-bottom: 6px; font-size: 0.95rem; }
 .ca-node p  { font-size: 0.82rem; color: rgba(255,255,255,0.65) !important; line-height: 1.5; }
-.ca-apex-box {
-  display: inline-flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 8px;
-  background: linear-gradient(135deg, var(--wine) 0%, var(--wine-2) 100%);
-  color: var(--blush);
-  border-radius: var(--r);
-  padding: 18px 48px;
-  font-weight: 700;
-  font-size: 1rem;
-  box-shadow: var(--sh);
-  border: 1px solid rgba(189,120,128,0.22);
-}
-.ca-apex-box .ca-apex-icon { color: var(--rose); }
 /* Light section overrides */
 .section--white .ca-node, .section--mint .ca-node, .section--clean .ca-node {
   background: #fff; border-color: rgba(16,43,31,0.14);
 }
 .section--white .ca-node p, .section--mint .ca-node p, .section--clean .ca-node p {
   color: rgba(16,43,31,0.65) !important;
+}
+@media (max-width: 720px) {
+  .ca-fig { aspect-ratio: auto; display: flex; flex-direction: column; align-items: stretch; gap: 6px; }
+  .ca-fig-lines { display: none; }
+  .ca-fig .ca-node { position: static; width: 100%; height: auto; }
+  .ca-fig-sep { display: flex; justify-content: center; color: var(--rose); }
 }
 
 /* ---- BLOOM HORIZONTAL TABLE ---- */
